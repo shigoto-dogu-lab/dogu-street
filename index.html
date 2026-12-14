@@ -20,7 +20,7 @@ dialog{background:#fffdf7;border-radius:16px;overscroll-behavior:contain;max-wid
 @media(max-height:490px){#walk #aisles{top:56px}#pad{bottom:14px}footer{display:none}}
 #shops .amazon{white-space:nowrap;font-size:12px}#shops .amazon:after{display:none}#card p{text-wrap:pretty}#entry p{text-wrap:pretty}@media(max-width:359px){#shops{grid-template-columns:1fr}}@media(min-width:700px){.hero{max-height:none}}
 #entry{display:none}#loader{position:fixed;inset:0;background:linear-gradient(150deg,#88c3e1,#f7e1bb);display:grid;place-items:center;z-index:99;transition:opacity .46s}#loader div{padding:28px;text-align:center;background:#103d35ed;border-radius:17px;color:white;font-size:12px;max-width:94%}#loader progress{display:block;width:100%;margin:16px auto;accent-color:#ffdb94}#loader b{font:14px Georgia;letter-spacing:.32em;color:#ffdc9e}#brand,.ad{position:absolute;z-index:2;pointer-events:none;background:#fffdf2ed;color:#123b31;padding:6px 10px;border-radius:6px;font-size:11px;left:2%;bottom:13px}#brand{top:13px;bottom:auto;background:#12382ff5;color:#fffdf0;font:bold 16px serif;letter-spacing:.07em;padding:9px 15px}#brand em{font:10px Georgia;letter-spacing:.25em;color:#ffda93;display:block}#walk nav{left:auto;right:2%;gap:9px}#walk #aisles{top:77px}#walk small{padding:8px 14px}#walk nav button{border:1px solid #fff8}#walk #show{background:#fff9ee;color:#103b31}#walk footer{bottom:51px;font-size:11px;transition:opacity .5s}.tile{position:relative}.tile:before{content:'PR';position:absolute;top:6px;left:6px;background:#fff9eb;font:bold 10px sans-serif;color:#914729;padding:2px 6px;border-radius:4px}#catalog details{margin-top:25px;overflow-wrap:anywhere}#card #category:before{content:'PR　';font-weight:bold}#walk{background:#95cbe9}@media(max-width:735px){#brand{font-size:13px;padding:7px}#walk nav{gap:4px}#walk small{position:fixed;top:64px;left:50%;transform:translateX(-50%);max-width:96%;white-space:nowrap;font-size:11px}#walk #aisles{top:103px}#walk .ad{font-size:10px;padding:4px 6px}#walk footer{right:8px;left:auto;transform:none;max-width:47%;white-space:normal;bottom:50px}#walk #pad{bottom:54px}}@media(max-height:500px){#walk small{display:none}#walk #aisles{top:60px}}</style>
-<div id=loader><div><b>LONDON　/　06</b><h1>仕事道具ラボ</h1><progress id=loadbar max=100 value=15></progress>この商店街には広告（アフィリエイトリンク）が含まれます<br><button id=skip style="margin-top:15px;padding:5px 12px">2D一覧を見る</button></div></div><main id=entry><button id=enter></button><button id=list></button><span id=amount></span></main><main hidden id=catalog><div class=row><button id=back>‹　戻る</button><div class=tag>仕事道具ラボ　/　STREET</div></div><h2 style="margin-top:20px">道具の一覧　／　London</h2><p class=muted>この商店街には広告（アフィリエイトリンク）が含まれます<br>展示は3Dイメージです。<span id=note></span></p><div id=filters><select id=shopFilter aria-label="店を選ぶ"><option value="">全店を見る</option></select><input id=find type=search aria-label="道具を検索" placeholder="商品名・型番・番号で検索"></div><output id=listCount aria-live=polite></output><div id=items></div><details hidden><summary>カタログ管理　／　JSON取込・保存</summary><p>現在のJSONを保存し、配列の順で棚に並べます。1〜90件、shop が 0〜5 の整数（A〜F店）、各店24点まで。棚は下から順に左右交互。IDは重複しない半角英数字・ハイフン・下線。shape は見本の形状名を使用。description は説明、choice は選ぶ目安。写真は権利確認済みのものだけ photo に JPEG・PNG・WebP のデータURL、photoAllowed に true を指定。外部URLは使えません。写真は商品カードからも追加できます。変更後は「更新版HTMLを保存」を選び、次回は保存したファイルを開いてください。</p><button id=export>JSONを書き出す</button><p><label>JSON取込 <input type=file id=import accept=".json"></label></p><div id=report role=status></div><button id=save>更新版HTMLを保存</button></details><details><summary>広告と外部リンクについて</summary><p>この商店街の商品リンクには広告（アフィリエイトリンク）が含まれます。楽天ROOMは本人の投稿ページへのリンクです。Amazonのリンクはアソシエイトリンク（広告）で、このページはAmazonアソシエイト・プログラムと楽天アフィリエイトの参加者です。リンク経由で購入されると、運営者に紹介料が入る場合があります。価格や在庫は移動先の各サービスでご確認ください。</p></details></main>
+<div id=loader><div><b>LONDON　/　06</b><h1>仕事道具ラボ</h1><progress id=loadbar max=100 value=15></progress>この商店街には広告（アフィリエイトリンク）が含まれます<br><button id=skip style="margin-top:15px;padding:5px 12px">2D一覧を見る</button></div></div><main id=entry><button id=enter></button><button id=list></button><span id=amount></span></main><main hidden id=catalog><div class=row><button id=back>‹　戻る</button><div class=tag>仕事道具ラボ　/　STREET</div></div><h2 style="margin-top:20px">道具の一覧　／　London</h2><p class=muted>この商店街には広告（アフィリエイトリンク）が含まれます<br>展示は3Dイメージです。<span id=note></span></p><div id=filters><select id=shopFilter aria-label="店を選ぶ"><option value="">全店を見る</option></select><input id=find type=search aria-label="道具を検索" placeholder="商品名・型番・番号で検索"></div><output id=listCount aria-live=polite></output><div id=items></div><details hidden><summary>カタログ管理　／　JSON取込・保存</summary><p>現在のJSONを保存し、配列の順で棚に並べます。1〜192件、shop が 0〜5 の整数（A〜F店）、各店32点まで（左右4段・各段4点）。shop は各商品に明記してください。棚は下から順に左右交互。IDは重複しない半角英数字・ハイフン・下線。shape は見本の形状名を使用。description は説明、choice は選ぶ目安。写真は権利確認済みのものだけ photo に JPEG・PNG・WebP のデータURL、photoAllowed に true を指定。外部URLは使えません。写真は商品カードからも追加できます。変更後は「更新版HTMLを保存」を選び、次回は保存したファイルを開いてください。</p><button id=export>JSONを書き出す</button><p><label>JSON取込 <input type=file id=import accept=".json"></label></p><div id=report role=status></div><button id=save>更新版HTMLを保存</button></details><details><summary>広告と外部リンクについて</summary><p>この商店街の商品リンクには広告（アフィリエイトリンク）が含まれます。楽天ROOMは本人の投稿ページへのリンクです。Amazonのリンクはアソシエイトリンク（広告）で、このページはAmazonアソシエイト・プログラムと楽天アフィリエイトの参加者です。リンク経由で購入されると、運営者に紹介料が入る場合があります。価格や在庫は移動先の各サービスでご確認ください。</p></details></main>
 <section id=walk hidden><div id=brand>仕事道具ラボ<em>LONDON</em></div><div class=ad>この商店街には広告（アフィリエイトリンク）が含まれます</div><nav class=row><button id=home>入口</button><small></small><button id=mapBtn>地図</button><button id=show>一覧</button></nav><div id=aisles hidden><button id=desk>左棚</button><button id=help>案内</button><button id=out>出口を向く</button><button id=carry>右棚</button></div><footer><b>WASD 移動　・　ドラッグで見回す　・　商品をクリック</b><span>左で移動　右で見回す　商品をタップ</span></footer><div id=pad><i></i></div></section>
 <dialog id=card aria-labelledby=title><div class=row><div class=tag id=category></div><button aria-label="閉じる" id=close>×</button></div><div id=caption></div><div id=visual></div><h2 id=title></h2><div id=model></div><p id=use></p><p id=choice></p><div id=externalNote class=muted>PR　価格は購入先ページでご確認ください。</div><div id=shops></div><button id=resume class="wide primary">買い物に戻る</button><div class=muted id=hash></div><details id=addPhoto hidden><summary>手元の写真を追加・変更</summary><p>自分で撮影した写真か、このファイルでの使用・保存の許諾を得た同一商品の写真を選んでください。端末内で処理します。</p><label><input type=checkbox id=rights> この写真の利用権を確認しました</label><input type=file id=photoFile accept="image/jpeg,image/png,image/webp" disabled><div id=photoReport role=status></div><button id=removePhoto class=wide hidden>写真を外して模型に戻す</button><button id=photoSave class=wide>更新版HTMLを保存</button></details></dialog>
 <dialog id=guide><div class=row><h2>道具通りマップ</h2><button id=guideClose>閉じる</button></div><p>行きたい店を選ぶと、その店の前に移動します。左右のガラス越しに商品をタップできます。</p><center>↑　通りの奥</center><div id=directions></div><center>入口</center><div id=toggleRow><button class=wide id=quality>滑らかさ優先</button><button class=wide id=restart>入口へ戻る</button></div><label><input type=checkbox id=calm> 歩行時の揺れを抑える</label></dialog><script type="text/plain" id="lib">/*The MIT License
@@ -101,8 +101,10 @@ const sourceHTML='<!doctype html>'+document.documentElement.outerHTML
 const base=JSON.parse($('stock').textContent),zones=['机上製作所','夕凪珈琲','音と電気','旅と余白','日々の台所','洗い日和']
 const english=['DESK WORKS','DUSK COFFEE','PULSE AUDIO','SLOW TRAVEL','PANTRY','DAILY CARE'],uses=['PC・文具','コーヒー・飲料・軽食','モバイル・充電・音響','旅支度・休息・空調','調理・保存・食品','掃除・洗濯・ケア']
 const hints=['机の広さと作業時の姿勢、使う頻度を考えてみましょう。','一度に使う量、保管方法、容器の容量を確かめましょう。','接続端子や通信方式と、使用する機器との互換性を確認。','持ち歩くときの重さや、収納に必要な広さを確認。','保存方法や使い切れる量、置き場所を考えてみましょう。','用途と使用上の注意、保管場所を確認しましょう。']
+// Four product levels per side, four items per level. Keep data and physical shelf limits aligned.
+const SHELF_LEVELS=4,SHELF_COLUMNS=4,SHELF_SLOTS_PER_LEVEL=2*SHELF_COLUMNS,SHOP_LIMIT=SHELF_LEVELS*SHELF_SLOTS_PER_LEVEL,CATALOG_LIMIT=zones.length*SHOP_LIMIT
 let CATALOG,shown,game,from='entry',page='entry',card=$('card')
-function prepare(rows){let count=zones.map(()=>0);CATALOG=rows.map((p,i)=>{let shop=p.shop??Math.floor(i/15),slot=count[shop]++;return {...p,shop,number:String(i+1).padStart(2,'0'),slot,shelf:zones[shop],sub:zones[shop]+' ・ '+(slot%2?'右':'左')+'棚 '+(Math.floor(slot/8)+1)+'段目'}});shown=CATALOG.filter(p=>p.status!=='hidden')}
+function prepare(rows){let count=zones.map(()=>0);CATALOG=rows.map((p,i)=>{let shop=p.shop??Math.floor(i/15),slot=count[shop]++;return {...p,shop,number:String(i+1).padStart(2,'0'),slot,shelf:zones[shop],sub:zones[shop]+' ・ '+(slot%2?'右':'左')+'棚 '+(Math.floor(slot/SHELF_SLOTS_PER_LEVEL)+1)+'段目'}});shown=CATALOG.filter(p=>p.status!=='hidden')}
 prepare(base)
 function download(content,name,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 $('export').onclick=()=>download(JSON.stringify(CATALOG.map(({number,slot,shelf,sub,...r})=>r),null,2),'Dogu-Stock.json','application/json')
@@ -110,14 +112,15 @@ $('save').onclick=()=>download(sourceHTML.replace(/<script id="stock" type="appl
 $('import').onchange=async e=>{try{
 let f=e.target.files[0];if(f.size>70000000)throw 0
 let rows=JSON.parse(await f.text()),ids=new Set()
-if(!Array.isArray(rows)||!rows.length||rows.length>90)throw 0
+if(!Array.isArray(rows)||!rows.length||rows.length>CATALOG_LIMIT)throw 0
 for(let r of rows){
 if(typeof r.name!=='string'||!r.name.trim()||typeof r.id!=='string'||!/^[A-Za-z0-9_-]{1,70}$/.test(r.id)||ids.has(r.id)||!['demo','reference','hidden'].includes(r.status)||['description','model','photo','source','choice','amazon','official'].some(k=>r[k]!=null&&typeof r[k]!=='string')||! /^[a-z]{1,20}$/.test(r.shape)||r.photo&&(r.photoAllowed!==true||!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(r.photo)))throw 0
 ids.add(r.id)}
-if(rows.some(p=>p.shop!=null&&(!Number.isInteger(p.shop)||p.shop<0||p.shop>5))||zones.some((_,j)=>rows.filter((p,i)=>(p.shop??Math.floor(i/15))===j).length>24))throw 0
+// Validate the resolved shop as well; missing shop must not create a seventh store.
+if(rows.some((p,i)=>{let shop=p.shop??Math.floor(i/15);return !Number.isInteger(shop)||shop<0||shop>=zones.length})||zones.some((_,j)=>rows.filter((p,i)=>(p.shop??Math.floor(i/15))===j).length>SHOP_LIMIT))throw 0
 if(game){game.stop();game=null}
 prepare(rows);drawList();$('report').textContent=rows.length+'件を反映しました。保存するには更新版HTMLを書き出してください。'
-}catch{$('report').textContent='読み込めません。件数、IDの重複、画像形式、許諾欄を確認してください。'}e.target.value=''}
+}catch{$('report').textContent='読み込めません。全体1〜'+CATALOG_LIMIT+'件・各店'+SHOP_LIMIT+'点まで、shop（0〜5）、IDの重複、画像形式、許諾欄を確認してください。'}e.target.value=''}
 function filePhoto(p){return p.photoAllowed===true&&typeof p.photo==='string'&&/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(p.photo)}
 function showStill(el,p){
 el.replaceChildren()
@@ -1730,33 +1733,49 @@ for(let j of [-1,1]){
 group=inside;box(j*3.654,1.57,-3.59,.158,3.16,7.172,wall)
 if(i===0||i===5||i===1)plant(j*2.602,-6.31)
 group=groupAt(inside,j*3.437,0,-3.746,-j*pi/2)
-box(0,1.478,0,4.58,2.96,.133,deep);for(let n=0;n<3;n++)pic(0,.692+n*.704,.074,4.43,.702,panel)
+// Keep the cabinet and room dimensions unchanged. Five boards bound four display bays.
+const shelfBase=.34,shelfPitch=.55,shelfBoardY=Array.from({length:SHELF_LEVELS+1},(_,n)=>shelfBase+n*shelfPitch),shelfLabelHeight=.10,shelfMaxItemHeight=.42
+box(0,1.478,0,4.58,2.96,.133,deep);for(let n=0;n<SHELF_LEVELS;n++)pic(0,shelfBase+(n+.5)*shelfPitch,.074,4.43,shelfPitch-.002,panel)
 for(let n of [-2,-1,0,1,2]){
 let edge=Math.abs(n)===2,slim=!edge&&(i===2||i===5||i===4||i===1&&n!==0)
 box(n*1.099,1.417,slim?.108:.329,edge?.081:.046,2.816,slim?.086:.627,edge||i===1?frame:oak2)
-if(slim)for(let y of [.345,1.044,1.748,2.452])box(n*1.099,y-.067,.342,.037,.083,.48,chrome)}
-for(let y of [.34,1.044,1.748,2.452]){
+if(slim)for(let y of shelfBoardY)box(n*1.099,y-.067,.342,.037,.083,.48,chrome)}
+for(let y of shelfBoardY){
 box(0,y,.333,4.475,.073,.677,oak2);box(0,y-.048,.566,4.41,.022,.041,cool?coolLight:lit)
 if(i!==2&&i!==5)pic(0,y+.039,.366,4.4,.584,maple).rotation.x=-pi/2}
 box(0,.149,.327,4.472,.261,.656,frame)
 for(let k=-1.5;k<2;k++){box(k*1.096,.154,.661,1.068,.234,.033,oak2);box(k*1.096,.201,.692,.251,.022,.041,deep)}
-pic(0,2.68,.468,2.663,.338,sign(uses[i],bg,fg,false,j===-1?'LEFT':'RIGHT'))
+// The top board ends at 2.5765; the sign starts at 2.601, clear of the board.
+pic(0,2.77,.468,2.663,.338,sign(uses[i],bg,fg,false,j===-1?'LEFT':'RIGHT'))
 let rack=group,goods=groupAt(merchandise,j*3.437,0,-3.746,-j*pi/2)
-for(let n=0;n<3;n++){
-let tags=[],nitems=CATALOG.filter(v=>v.shop===i&&Math.floor(v.slot/8)===n&&v.slot%2===(j===1?1:0)).length
-for(let k=0;k<4;k++){
-let item=stock.find(v=>v.slot===n*8+(k-Math.floor((4-nitems)/2))*2+(j===1?1:0)&&k>=Math.floor((4-nitems)/2)&&k<Math.floor((4-nitems)/2)+nitems),x=(k-1.5)*1.1,y=.386+n*.704
+// Fit tall merchandise uniformly (never distort it), then seat its base on the shelf.
+// Only shelf copies are fitted; storefront and product-card preview models are unchanged.
+function shelfProduct(item,x,y,z,scale,angle){
+let g=product(item,x,y,z,scale,angle),bounds=new T.Box3().setFromObject(g),height=bounds.max.y-bounds.min.y
+if(Number.isFinite(height)&&height>0){
+if(height>shelfMaxItemHeight){g.scale.multiplyScalar(shelfMaxItemHeight/height);bounds.setFromObject(g)}
+g.position.y+=y-bounds.min.y
+}
+return g
+}
+for(let n=0;n<SHELF_LEVELS;n++){
+let tags=[],nitems=CATALOG.filter(v=>v.shop===i&&Math.floor(v.slot/SHELF_SLOTS_PER_LEVEL)===n&&v.slot%2===(j===1?1:0)).length,first=Math.floor((SHELF_COLUMNS-nitems)/2)
+let boardY=shelfBoardY[n],y=boardY+.046,labelY=boardY-.014
+for(let k=0;k<SHELF_COLUMNS;k++){
+let item=stock.find(v=>v.slot===n*SHELF_SLOTS_PER_LEVEL+(k-first)*2+(j===1?1:0)&&k>=first&&k<first+nitems),x=(k-(SHELF_COLUMNS-1)/2)*1.1
 tags.push(item)
-if(!item){if(n===2&&k%2===0){box(x,y+.242,.189,.789,.441,.045,wall);pic(x,y+.239,.217,.73,.377,poster)}continue}
+if(!item){if(n===SHELF_LEVELS-1&&k%2===0){box(x,y+.205,.189,.789,.39,.045,wall);pic(x,y+.205,.217,.73,.34,poster)}continue}
 group=goods
 if(['bottle','pack','spray','jar','bar','tin','cup'].includes(item.shape)&&!item.reference){
-for(let m of [-1,0,1])product(item,x+m*.312,y,.436,.476,(rand()-.5)*.28)
-}else{let sc=item.shape==='pen'?.777:item.shape==='mouse'?.735:.661;product(item,x,y,.38,sc,(rand()-.5)*.17)}
+for(let m of [-1,0,1])shelfProduct(item,x+m*.312,y,.436,.476,(rand()-.5)*.28)
+}else{let sc=item.shape==='pen'?.777:item.shape==='mouse'?.735:.661;shelfProduct(item,x,y,.38,sc,(rand()-.5)*.17)}
 group=rack
 mesh(leaf,x,y-.003,.399,.324,.009,.168,deep)
-hits.push({p:item,i,x:j*3.04,y:y+.247,z:-3.746+j*x,w:.641,h:.7,d:1.08})
+// A separate click volume per cell; include its PR label, but not the next row.
+let hitBottom=labelY-shelfLabelHeight/2,hitHeight=shelfPitch-.01
+hits.push({p:item,i,x:j*3.04,y:hitBottom+hitHeight/2,z:-3.746+j*x,w:.641,h:hitHeight,d:1.08})
 }
-pic(0,.326+n*.704,.688,4.4,.121,tex(1536,48,(g,w,h)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.textAlign='center';g.font='bold 26px sans-serif';tags.forEach((p,k)=>{if(p){g.fillStyle='#f6efda';g.fillRect(k*384+4,3,376,42);g.fillStyle=bg;g.fillText('PR '+p.number+'  '+p.name,k*384+192,34,359)}})}))
+pic(0,labelY,.688,4.4,shelfLabelHeight,tex(1536,48,(g,w,h)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.textAlign='center';g.font='bold 26px sans-serif';tags.forEach((p,k)=>{if(p){g.fillStyle='#f6efda';g.fillRect(k*384+4,3,376,42);g.fillStyle=bg;g.fillText('PR '+p.number+'  '+p.name,k*384+192,34,359)}})}))
 }
 }
 group=S
